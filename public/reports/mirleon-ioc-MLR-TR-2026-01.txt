@@ -1,0 +1,11 @@
+# MIRLEON — MLR-TR-2026-01 teknik göstergeler (defang)
+# Kaynak veri kesimi: 08.10.2026 07:17 UTC
+# Bağlamsal gözlem kayıtlarıdır; kötü niyeti doğrulanmış IOC değildir.
+
+G-01  domain  turkcell-poste[.]com[.]ph
+G-02  ipv4    45[.]79[.]222[.]138
+G-03  asn     AS63949
+G-04  cidr    45.79.192.0/19
+G-05  cidr    45.79.0.0/16
+G-06  url     Veri sunulmadı
+G-07  sha256  Veri sunulmadı

@@ -1,0 +1,19 @@
+# Customer workspace
+- [x] Müşteri panelinin tasarım dilini paylaşılan dünya haritası referansına göre bordo ve açık gri kurumsal düzene dönüştür; işlevleri ve telefon uyumunu doğrula.
+- [x] Create and visually verify an academic, official engineering threat intelligence PDF using source evidence and explicitly marked gaps.
+- [x] Simplify the customer menu around priorities and add contextual investigation and action navigation.
+- [x] Build customer-first overview and reorganize navigation; verify all pages and interactions.
+- [x] Organize the shared customer experience around each customer's protected brand.
+- [x] Map screenshot information categories to menus and distinguish source summaries from computed sample values.
+- [x] Threat list view: columns address, score, first seen, USOM status (reference image-7).
+- [x] Onay kutusu, liste görünümü, işlem geçmişi, aylık rapor, müşteri dili, mobil onay düğmesi
+- [ ] Connect real customer analytics — blocked by unavailable detailed source records and monitoring service.
+- [x] Tehditler: marka panelini iç içe menü görünümünden çıkar (filtre şeridi)
+- [x] Mobil uyum: tüm müşteri sayfalarını telefon genişliğinde kontrol et ve düzelt
+- [x] Rapor eksikleri: gösterge dosyaları (CSV/TXT), geçici koruma rehberi, bildirim taslakları (ek paket)
+- [x] Raporu indir düğmesi PDF indirir; Raporlar'a kanıt giriş alanları (kaynak + tespit zamanı, eksik işaretli)
+- [x] Teknik raporu uluslararası referanslarla güçlendir; uygunluk sınırlarını ve eksik kanıtları açıkça belirt, indirilen PDF'yi ve rapor künyesini güncelle.
+- [ ] Tam uygunluk ve uzman onayı — bilgi sahibinin paylaşım kararı, analist/inceleyen kimliği ve gerçek ham kanıtlar bekleniyor.
+- [x] Raporun tamamını tek tipografi, kapak, tablo ve sayfa sistemiyle yeniden tasarla; PDF indirmesini ve tüm sayfaları doğrula.
+- [x] Reddedilen v11 yerine belirgin biçimde farklı kurumsal yayın düzeni hazırla; tüm PDF sayfalarını ve indirme dosyasını doğrula.
+- [x] Yayınlanan projenin kaynak kodunu indirilebilir ZIP olarak teslim et

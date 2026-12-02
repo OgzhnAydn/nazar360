@@ -1,0 +1,8 @@
+﻿id;type;value_defanged;value;evidence_level;observed_utc;source;block_recommended;note;source_cutoff_utc;first_seen_utc;last_seen_utc
+G-01;domain;turkcell-poste[.]com[.]ph;turkcell-poste.com.ph;"Kaynakta doğrulandı (altyapı); davranış bildirildi";;S1 s.7;değerlendir;Vaka alan adı;2026-10-08T07:17:00Z;;
+G-02;ipv4;45[.]79[.]222[.]138;45.79.222.138;Kaynakta doğrulandı;;S1 s.7 Google DNS;hayır;"Paylaşımlı barındırma; IP engellemesi önerilmez";2026-10-08T07:17:00Z;;
+G-03;asn;AS63949;AS63949;Kaynakta doğrulandı;;S1 s.7 RIPEstat;hayır;"AKAMAI-LINODE-AP; operatör kimliği değildir";2026-10-08T07:17:00Z;;
+G-04;cidr;45.79.192.0/19;45.79.192.0/19;Kaynakta doğrulandı;;S1 s.7 RIPEstat;hayır;BGP öneki;2026-10-08T07:17:00Z;;
+G-05;cidr;45.79.0.0/16;45.79.0.0/16;Kaynakta doğrulandı;;S1 s.7 ARIN;hayır;ARIN tahsis bloğu;2026-10-08T07:17:00Z;;
+G-06;url;Veri sunulmadı;;Veri sunulmadı;;;hayır;Son hedef URL bilinmiyor;;;
+G-07;sha256;Veri sunulmadı;;Veri sunulmadı;;;hayır;Dosya gözlemi yok;;;
